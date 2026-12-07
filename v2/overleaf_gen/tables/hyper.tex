@@ -1,0 +1,9 @@
+\begin{table}[t]\centering\caption{Hyper-parameters selected on the validation set (seed 0).}\label{tab:hyper}
+\resizebox{\columnwidth}{!}{\begin{tabular}{llccccc}\toprule
+Dataset & Setting & $\lambda$ & FairMF $\gamma$ & Centroid $(\alpha,\beta)$ & AR-FMF $(\alpha,\beta)$ & xQuAD\\\midrule
+MovieLens-100K & rating & 25 & 1 & (1, 0) & (1000, 0) & 0.5 \\
+MovieLens-1M & rating & 25 & 0.1 & (0, 10) & (1000, 10) & 0.7 \\
+MovieLens-100K & ranking & 25 & 0.1 & (0, 0) & (5000, 0) & 0.7 \\
+MovieLens-1M & ranking & 50 & 0.1 & (0, 0) & (5000, 0) & 0.9 \\
+Last.fm-360K & ranking & 50 & 0.1 & (0, 0) & (5000, 5000) & 0.9 \\
+\bottomrule\end{tabular}}\end{table}

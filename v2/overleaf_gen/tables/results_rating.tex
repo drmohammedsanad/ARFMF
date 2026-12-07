@@ -1,0 +1,19 @@
+\begin{table*}[t]\centering
+\caption{Rating-prediction setting on MovieLens (models trained on the squared rating loss). Mean$\pm$std over five seeds, $K=10$; best value per dataset in bold; $^{*}$: AR-FMF differs from MF with $p<0.05$ (paired $t$-test).}\label{tab:results_rating}
+\resizebox{\linewidth}{!}{\begin{tabular}{lcccccccc}\toprule
+Model & RMSE$\downarrow$ & MAE$\downarrow$ & Recall@10$\uparrow$ & NDCG@10$\uparrow$ & SP$\downarrow$ & UGap$\downarrow$ & ExpGap$\downarrow$ & Cov@10$\uparrow$\\
+\midrule\multicolumn{9}{c}{\textbf{MovieLens-100K}}\\\midrule
+MF & \textbf{0.9849$\pm$0.004} & \textbf{0.7959$\pm$0.003} & \textbf{0.0985$\pm$0.002} & \textbf{0.1588$\pm$0.002} & 0.0578$\pm$0.002 & 0.2147$\pm$0.012 & 0.9220$\pm$0.009 & 0.1283$\pm$0.003 \\
+FairMF & 0.9864$\pm$0.004 & 0.7974$\pm$0.003 & 0.0975$\pm$0.002 & 0.1572$\pm$0.003 & 0.0575$\pm$0.002 & 0.2130$\pm$0.011 & 0.9260$\pm$0.010 & 0.1213$\pm$0.004 \\
+AR-FMF (centroid) & 0.9864$\pm$0.004 & 0.7974$\pm$0.003 & 0.0975$\pm$0.002 & 0.1572$\pm$0.003 & 0.0575$\pm$0.002 & 0.2130$\pm$0.011 & 0.9260$\pm$0.010 & 0.1213$\pm$0.004 \\
+\textbf{AR-FMF} & 0.9989$\pm$0.004$^{*}$ & 0.8076$\pm$0.003$^{*}$ & 0.0976$\pm$0.003 & 0.1583$\pm$0.003 & \textbf{0.0212$\pm$0.002}$^{*}$ & 0.2164$\pm$0.011 & 0.9420$\pm$0.004$^{*}$ & 0.1313$\pm$0.005 \\
+MF+xQuAD & -- & -- & 0.0970$\pm$0.002 & 0.1549$\pm$0.002 & -- & \textbf{0.2020$\pm$0.013} & \textbf{0.8446$\pm$0.009} & 0.1326$\pm$0.004 \\
+\textbf{AR-FMF+xQuAD} & -- & -- & 0.0960$\pm$0.003 & 0.1544$\pm$0.003 & 0.0212$\pm$0.002 & 0.2032$\pm$0.011 & 0.8588$\pm$0.008 & \textbf{0.1363$\pm$0.005} \\
+\midrule\multicolumn{9}{c}{\textbf{MovieLens-1M}}\\\midrule
+MF & \textbf{0.8755$\pm$0.002} & \textbf{0.6934$\pm$0.002} & 0.0923$\pm$0.001 & 0.1813$\pm$0.001 & 0.2065$\pm$0.000 & 0.2449$\pm$0.003 & 0.9695$\pm$0.004 & 0.1690$\pm$0.003 \\
+FairMF & 0.8756$\pm$0.002 & 0.6934$\pm$0.002 & 0.0923$\pm$0.001 & 0.1813$\pm$0.001 & 0.2065$\pm$0.000 & 0.2447$\pm$0.003 & 0.9696$\pm$0.004 & 0.1685$\pm$0.003 \\
+AR-FMF (centroid) & 0.8811$\pm$0.002 & 0.6994$\pm$0.002 & \textbf{0.0933$\pm$0.001} & \textbf{0.1837$\pm$0.001} & 0.2049$\pm$0.001 & 0.2469$\pm$0.004 & 0.9669$\pm$0.004 & 0.1533$\pm$0.003 \\
+\textbf{AR-FMF} & 0.8902$\pm$0.002$^{*}$ & 0.7067$\pm$0.002$^{*}$ & 0.0928$\pm$0.001 & 0.1813$\pm$0.002 & \textbf{0.1406$\pm$0.000}$^{*}$ & 0.2339$\pm$0.003$^{*}$ & 0.9730$\pm$0.004$^{*}$ & 0.1684$\pm$0.002 \\
+MF+xQuAD & -- & -- & 0.0895$\pm$0.001 & 0.1718$\pm$0.001 & -- & 0.2211$\pm$0.003 & 0.8343$\pm$0.008 & \textbf{0.1910$\pm$0.004} \\
+\textbf{AR-FMF+xQuAD} & -- & -- & 0.0894$\pm$0.001 & 0.1712$\pm$0.001 & 0.1406$\pm$0.000 & \textbf{0.2108$\pm$0.002} & \textbf{0.8274$\pm$0.008} & 0.1878$\pm$0.003 \\
+\bottomrule\end{tabular}}\end{table*}

@@ -1,0 +1,19 @@
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:110: RuntimeWarning: divide by zero encountered in power
+  dinv = np.where(deg > 0, deg ** -0.5, 0.0)
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:112: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:923.)
+  return torch.sparse_coo_tensor(torch.tensor(np.vstack([rows, cols])), torch.tensor(vals, dtype=torch.float32), (n, n)).coalesce()
+seed 0 {'NeuMF': np.float64(0.3013), 'LightGCN': np.float64(0.3066)} time 45
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:110: RuntimeWarning: divide by zero encountered in power
+  dinv = np.where(deg > 0, deg ** -0.5, 0.0)
+seed 1 {'NeuMF': np.float64(0.288), 'LightGCN': np.float64(0.2994)} time 51
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:110: RuntimeWarning: divide by zero encountered in power
+  dinv = np.where(deg > 0, deg ** -0.5, 0.0)
+seed 2 {'NeuMF': np.float64(0.3009), 'LightGCN': np.float64(0.3064)} time 55
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:110: RuntimeWarning: divide by zero encountered in power
+  dinv = np.where(deg > 0, deg ** -0.5, 0.0)
+seed 3 {'NeuMF': np.float64(0.3041), 'LightGCN': np.float64(0.303)} time 51
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:110: RuntimeWarning: divide by zero encountered in power
+  dinv = np.where(deg > 0, deg ** -0.5, 0.0)
+seed 4 {'NeuMF': np.float64(0.2931), 'LightGCN': np.float64(0.3074)} time 49
+NeuMF Recall@K=0.2424+-0.0055 NDCG@K=0.2975+-0.0060 UGap=0.1982+-0.0112 ExpGap=0.8885+-0.0217 Gini@K=0.9121+-0.0077 Cov@K=0.2837+-0.0153
+LightGCN Recall@K=0.2499+-0.0039 NDCG@K=0.3046+-0.0030 UGap=0.1871+-0.0125 ExpGap=0.8594+-0.0031 Gini@K=0.9035+-0.0010 Cov@K=0.3278+-0.0045

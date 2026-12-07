@@ -1,0 +1,68 @@
+{'dataset': 'lastfm', 'users': 4985, 'items': 3983, 'interactions': 168323, 'density_%': 0.8477503814481355, 'feedback': 'implicit (play counts)', 'mean_per_user': 33.76589769307924, 'mean_per_item': 42.26035651518956}
+MF 5.0 0.10251379888713483
+MF 10.0 0.10277028084830735
+MF 25.0 0.10340864800873695
+MF 50.0 0.1049454178854067
+ARFMF 0.0 0.0 0.1049 0.086 0.9318
+ARFMF 0.0 10.0 0.1049 0.086 0.9318
+ARFMF 0.0 50.0 0.1051 0.0859 0.932
+ARFMF 0.0 100.0 0.1047 0.0858 0.9322
+ARFMF 0.0 500.0 0.1049 0.0852 0.9327
+ARFMF 0.0 1000.0 0.1046 0.0845 0.9334
+ARFMF 0.0 5000.0 0.1027 0.0787 0.9356
+ARFMF 10.0 0.0 0.1049 0.086 0.9319
+ARFMF 10.0 10.0 0.1049 0.0859 0.9319
+ARFMF 10.0 50.0 0.105 0.0859 0.9321
+ARFMF 10.0 100.0 0.1047 0.0858 0.9323
+ARFMF 10.0 500.0 0.105 0.0852 0.9328
+ARFMF 10.0 1000.0 0.1046 0.0844 0.9335
+ARFMF 10.0 5000.0 0.1027 0.0786 0.9356
+ARFMF 50.0 0.0 0.1048 0.0859 0.932
+ARFMF 50.0 10.0 0.1048 0.0859 0.932
+ARFMF 50.0 50.0 0.1049 0.0858 0.9322
+ARFMF 50.0 100.0 0.1047 0.0857 0.9323
+ARFMF 50.0 500.0 0.1049 0.0851 0.933
+ARFMF 50.0 1000.0 0.1046 0.0844 0.9337
+ARFMF 50.0 5000.0 0.1026 0.0786 0.9355
+ARFMF 100.0 0.0 0.1049 0.0858 0.9321
+ARFMF 100.0 10.0 0.1048 0.0858 0.9321
+ARFMF 100.0 50.0 0.1048 0.0857 0.9323
+ARFMF 100.0 100.0 0.1048 0.0857 0.9323
+ARFMF 100.0 500.0 0.105 0.0851 0.9331
+ARFMF 100.0 1000.0 0.1044 0.0843 0.9339
+ARFMF 100.0 5000.0 0.1025 0.0785 0.9354
+ARFMF 500.0 0.0 0.1049 0.0853 0.9336
+ARFMF 500.0 10.0 0.1049 0.0852 0.9336
+ARFMF 500.0 50.0 0.1049 0.0852 0.9336
+ARFMF 500.0 100.0 0.1051 0.0851 0.9337
+ARFMF 500.0 500.0 0.1049 0.0845 0.9342
+ARFMF 500.0 1000.0 0.1042 0.0838 0.9343
+ARFMF 500.0 5000.0 0.1025 0.078 0.9353
+ARFMF 1000.0 0.0 0.1047 0.0846 0.9344
+ARFMF 1000.0 10.0 0.1046 0.0846 0.9343
+ARFMF 1000.0 50.0 0.1046 0.0846 0.9347
+ARFMF 1000.0 100.0 0.1048 0.0845 0.9348
+ARFMF 1000.0 500.0 0.1046 0.0839 0.9351
+ARFMF 1000.0 1000.0 0.1045 0.0832 0.9349
+ARFMF 1000.0 5000.0 0.1026 0.0774 0.9358
+ARFMF 5000.0 0.0 0.1042 0.0816 0.9398
+ARFMF 5000.0 10.0 0.1042 0.0816 0.9399
+ARFMF 5000.0 50.0 0.1042 0.0816 0.9398
+ARFMF 5000.0 100.0 0.1042 0.0815 0.9397
+ARFMF 5000.0 500.0 0.104 0.081 0.9393
+ARFMF 5000.0 1000.0 0.1039 0.0804 0.9384
+ARFMF 5000.0 5000.0 0.1024 0.0752 0.9347
+chosen {'MF': {'lam': 50.0}, 'FairMF': {'lam': 50.0, 'gamma': 0.1}, 'AR-FMF': {'lam': 50.0, 'alpha': 5000.0, 'beta': 5000.0}, 'AR-FMF-centroid': {'lam': 50.0, 'alpha': 0.0, 'beta': 0.0}, 'xQuAD': {'lam': 50.0, 'xlam': 0.9}} tuning time 409.2669472694397
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:112: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:923.)
+  return torch.sparse_coo_tensor(torch.tensor(np.vstack([rows, cols])), torch.tensor(vals, dtype=torch.float32), (n, n)).coalesce()
+neural time 574.0341334342957
+seed 0 {'MF': np.float64(0.1569), 'FairMF': np.float64(0.1569), 'AR-FMF-centroid': np.float64(0.1569), 'AR-FMF': np.float64(0.1549), 'MF+xQuAD': np.float64(0.1513), 'NeuMF': np.float64(0.1297), 'LightGCN': np.float64(0.1245)}
+neural time 511.9026961326599
+seed 1 {'MF': np.float64(0.1538), 'FairMF': np.float64(0.1539), 'AR-FMF-centroid': np.float64(0.1538), 'AR-FMF': np.float64(0.1509), 'MF+xQuAD': np.float64(0.1474), 'NeuMF': np.float64(0.1266), 'LightGCN': np.float64(0.1214)}
+neural time 575.4919235706329
+seed 2 {'MF': np.float64(0.1525), 'FairMF': np.float64(0.1525), 'AR-FMF-centroid': np.float64(0.1525), 'AR-FMF': np.float64(0.1486), 'MF+xQuAD': np.float64(0.1463), 'NeuMF': np.float64(0.132), 'LightGCN': np.float64(0.1198)}
+neural time 592.2546010017395
+seed 3 {'MF': np.float64(0.1568), 'FairMF': np.float64(0.1568), 'AR-FMF-centroid': np.float64(0.1568), 'AR-FMF': np.float64(0.1533), 'MF+xQuAD': np.float64(0.1516), 'NeuMF': np.float64(0.1261), 'LightGCN': np.float64(0.1253)}
+neural time 534.3650329113007
+seed 4 {'MF': np.float64(0.1552), 'FairMF': np.float64(0.1553), 'AR-FMF-centroid': np.float64(0.1552), 'AR-FMF': np.float64(0.1504), 'MF+xQuAD': np.float64(0.1478), 'NeuMF': np.float64(0.1301), 'LightGCN': np.float64(0.1226)}
+done

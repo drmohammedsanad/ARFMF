@@ -1,0 +1,9 @@
+C:\Users\pc\PycharmProjects\ARFMF\v2\baselines.py:112: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:923.)
+  return torch.sparse_coo_tensor(torch.tensor(np.vstack([rows, cols])), torch.tensor(vals, dtype=torch.float32), (n, n)).coalesce()
+seed 0 {'NeuMF': np.float64(0.1481), 'LightGCN': np.float64(0.1788)} time 151
+seed 1 {'NeuMF': np.float64(0.1461), 'LightGCN': np.float64(0.1735)} time 198
+seed 2 {'NeuMF': np.float64(0.1435), 'LightGCN': np.float64(0.1755)} time 217
+seed 3 {'NeuMF': np.float64(0.1448), 'LightGCN': np.float64(0.1768)} time 228
+seed 4 {'NeuMF': np.float64(0.1487), 'LightGCN': np.float64(0.1753)} time 198
+NeuMF Recall@K=0.1511+-0.0019 NDCG@K=0.1462+-0.0019 UGap=0.0474+-0.0046 ExpGap=0.7815+-0.0211 Gini@K=0.8751+-0.0090 Cov@K=0.4798+-0.0239
+LightGCN Recall@K=0.1810+-0.0020 NDCG@K=0.1760+-0.0018 UGap=0.0411+-0.0037 ExpGap=0.6688+-0.0067 Gini@K=0.8390+-0.0019 Cov@K=0.6075+-0.0050

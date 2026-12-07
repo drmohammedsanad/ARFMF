@@ -1,0 +1,8 @@
+{'MF': {'lam': 25.0}, 'FairMF': {'lam': 25.0, 'gamma': 0.1}, 'AR-FMF': {'lam': 25.0, 'alpha': 1000.0, 'beta': 10.0}, 'AR-FMF-centroid': {'lam': 25.0, 'alpha': 0.0, 'beta': 10.0}, 'xQuAD': {'lam': 25.0, 'xlam': 0.7}} seeds 5
+MF               RMSE=0.8755±0.0020 MAE=0.6934±0.0016 Recall@K=0.0923±0.0010 NDCG@K=0.1813±0.0013 SP=0.2065±0.0005 UGap=0.2449±0.0033 ExpGap=0.9695±0.0039 Gini@K=0.9757±0.0003 Cov@K=0.1690±0.0032
+FairMF           RMSE=0.8756±0.0020 MAE=0.6934±0.0016 Recall@K=0.0923±0.0010 NDCG@K=0.1813±0.0013 SP=0.2065±0.0005 UGap=0.2447±0.0034 ExpGap=0.9696±0.0038 Gini@K=0.9758±0.0003 Cov@K=0.1685±0.0034
+AR-FMF-centroid  RMSE=0.8811±0.0019 MAE=0.6994±0.0016 Recall@K=0.0933±0.0011 NDCG@K=0.1837±0.0014 SP=0.2049±0.0005 UGap=0.2469±0.0041 ExpGap=0.9669±0.0040 Gini@K=0.9794±0.0002 Cov@K=0.1533±0.0025
+AR-FMF           RMSE=0.8902±0.0021 MAE=0.7067±0.0018 Recall@K=0.0928±0.0006 NDCG@K=0.1813±0.0016 SP=0.1406±0.0004 UGap=0.2339±0.0027 ExpGap=0.9730±0.0035 Gini@K=0.9785±0.0002 Cov@K=0.1684±0.0025
+MF+xQuAD         Recall@K=0.0895±0.0010 NDCG@K=0.1718±0.0010 UGap=0.2211±0.0027 ExpGap=0.8343±0.0083 Gini@K=0.9723±0.0003 Cov@K=0.1910±0.0036
+AR-FMF vs MF {'RMSE': np.float64(0.0), 'NDCG@K': np.float64(0.931), 'SP': np.float64(0.0), 'ExpGap': np.float64(0.0011), 'UGap': np.float64(0.0)}
+AR-FMF vs FairMF {'RMSE': np.float64(0.0), 'NDCG@K': np.float64(0.9948), 'SP': np.float64(0.0), 'ExpGap': np.float64(0.0008), 'UGap': np.float64(0.0001)}
